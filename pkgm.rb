@@ -1,8 +1,8 @@
 class Pkgm < Formula
   desc "Install Anything"
   homepage "https://github.com/pkgxdev/pkgm"
-  sha256 "17ef12b92217a87b76301fcfc2ffe3956217c31ce9e7d26e8f050201b4893aec"
-  url "https://github.com/pkgxdev/pkgm/releases/download/v0.12.5/pkgm-0.12.5.tgz"
+  sha256 "d64bab2ec79578f5db42ae801bf050768b8be6ef05cf11268cfb595d09663d03"
+  url "https://github.com/pkgxdev/pkgm/releases/download/v0.12.6/pkgm-0.12.6.tgz"
   license "Apache-2.0"
 
   livecheck do
