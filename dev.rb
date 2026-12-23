@@ -1,8 +1,8 @@
 class Dev < Formula
   desc "Isolated `dev` environments"
   homepage "https://github.com/pkgxdev/dev"
-  url "https://github.com/pkgxdev/dev/archive/refs/tags/v1.8.1.tar.gz"
-  sha256 "773acb933103adee217019efb40e3329d04e65fe5d74c02ee6c825d5ac9b8801"
+  url "https://github.com/pkgxdev/dev/archive/refs/tags/v1.8.2.tar.gz"
+  sha256 "9eec66300b2cebdb93ba5f3b0c5f93624fe7d670d6cb3918e935abc28b45078b"
   license "Apache-2.0"
 
   livecheck do
